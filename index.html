@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gửi Em</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Patrick+Hand&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <audio id="bg-music" loop>
+        <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="ask-screen">
+        <h1 class="question">Em có yêu anh không?</h1>
+        <div class="buttons">
+            <button id="btn-yes">Có, yêu lắm!</button>
+            <button id="btn-no">Không nha</button>
+        </div>
+    </div>
+
+    <div id="book-wrapper" class="hidden"> 
+        <div id="my-book">
+            
+            <div class="page" data-density="hard">
+                <div class="page-content full-image">
+                    <img src="assets/cover-front.jpg" alt="Bìa Trước" class="cover-img">
+                </div>
+            </div>
+
+            <div class="page" data-density="hard">
+                <div class="page-content text-center">
+                    <p style="font-family: 'Dancing Script'; font-size: 1.5rem; margin-top: 50%;">
+                        "Gửi người con gái anh thương..."
+                    </p>
+                </div>
+            </div>
+
+            <div class="page" data-density="hard">
+                 <div class="page-content text-center">
+                    <h2>Ngày đầu tiên...</h2>
+                    <img src="assets/photo1.jpg" alt="Ky niem 1" class="photo">
+                    <p>Em còn nhớ không? Hôm đó trời nắng nhẹ...</p>
+                </div>
+            </div>
+            
+            <div class="page" data-density="hard">
+                 <div class="page-content text-center">
+                    <p>Nụ cười của em làm anh xao xuyến mãi.</p>
+                    <img src="assets/photo2.jpg" alt="Ky niem 2" class="photo-small">
+                </div>
+            </div>
+
+            <div class="page" data-density="hard">
+                 <div class="page-content text-center">
+                    <h2>Những chuyến đi</h2>
+                    <img src="assets/photo3.jpg" alt="Ky niem 3" class="photo">
+                    <p>Đà Lạt lạnh nhưng có em thì ấm áp vô cùng.</p>
+                </div>
+            </div>
+
+            <div class="page" data-density="hard">
+                 <div class="page-content text-center">
+                    <h2>Những điều giản đơn</h2>
+                    <img src="assets/photo1.jpg" alt="Anh moi 1" class="photo"> 
+                    <p>Chỉ cần được ở bên cạnh em...</p>
+                </div>
+            </div>
+
+            <div class="page" data-density="hard">
+                 <div class="page-content text-center">
+                    <p>Là mọi bão giông đều dừng sau cánh cửa.</p>
+                    <img src="assets/photo2.jpg" alt="Anh moi 2" class="photo-small">
+                </div>
+            </div>
+
+            <div class="page" data-density="hard">
+                 <div class="page-content text-center">
+                    <h2>Tương lai</h2>
+                    <img src="assets/photo3.jpg" alt="Anh moi 3" class="photo">
+                    <p>Anh muốn cùng em đi tiếp chặng đường dài.</p>
+                </div>
+            </div>
+
+            <div class="page" data-density="hard">
+                 <div class="page-content video-container">
+                    <video id="final-video" controls playsinline>
+                        <source src="assets/video-to-tinh.mp4" type="video/mp4">
+                        Trình duyệt không hỗ trợ video.
+                    </video>
+                    <p class="video-caption">Xem hết nhé em ❤️</p>
+                </div>
+            </div>
+
+            <div class="page" data-density="hard">
+                <div class="page-content full-image">
+                    <img src="assets/cover-back.jpg" alt="Bìa Sau" class="cover-img">
+                </div>
+            </div>
+
+        </div> 
+        
+        <div class="controls">
+            <button id="prev-btn"><i class="fas fa-arrow-left"></i></button>
+            <button id="next-btn"><i class="fas fa-arrow-right"></i></button>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/page-flip/dist/js/page-flip.browser.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
